@@ -1,0 +1,38 @@
+<div class="contact-container">
+  <h2>Contact Us</h2>
+
+  <div class="contact-wrapper">
+    <!-- Left side: Info -->
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p>You can reach us anytime — we love hearing from you!</p>
+
+     <div class="info-item">
+  <i class="fa-solid fa-envelope"></i>
+  info&#64;greenmarket.com
+</div>
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        +20 100 123 4567
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        Cairo, Egypt
+      </div>
+
+      <div class="social-icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+      </div>
+    </div>
+
+    <!-- Right side: Form -->
+    <form class="contact-form" (ngSubmit)="sendMessage()">
+      <input type="text" placeholder="Your Name" [(ngModel)]="name" name="name" required />
+      <input type="email" placeholder="Your Email" [(ngModel)]="email" name="email" required />
+      <textarea rows="5" placeholder="Your Message" [(ngModel)]="message" name="message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>

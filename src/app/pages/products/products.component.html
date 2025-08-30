@@ -1,0 +1,29 @@
+<div class="products-container">
+  <h2 class="section-title">All Products</h2>
+
+  <!-- فلاتر التصنيفات -->
+  <div class="category-filter">
+    <button
+      *ngFor="let category of categories"
+      [class.active]="selectedCategory === category"
+      (click)="selectedCategory = category"
+    >
+      {{ category }}
+    </button>
+  </div>
+
+  <!-- المنتجات -->
+  <div class="products-grid">
+    <div class="product-card" *ngFor="let product of getFilteredProducts()">
+      <img [src]="product.image" [alt]="product.name" />
+      <div class="product-info">
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.category }} - {{ product.price }} EGP</p>
+        <div class="buttons">
+          <a [routerLink]="['/products', product.id]">Details</a>
+          <button (click)="addToCart(product)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

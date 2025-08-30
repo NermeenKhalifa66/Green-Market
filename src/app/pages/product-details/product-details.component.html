@@ -1,0 +1,19 @@
+<div class="product-details" *ngIf="product">
+  <div class="image-side">
+    <img [src]="product.image" [alt]="product.name" />
+  </div>
+
+  <div class="info-side">
+    <h1>{{ product.name }}</h1>
+    <h3 class="category">{{ product.category | titlecase }}</h3>
+    <p class="price">{{ product.price }} EGP</p>
+    <p class="desc">
+Top quality and super fresh. Get yours delivered fast!
+    </p>
+    <button class="add-btn" (click)="addToCart(product)">Add to Cart</button>
+  </div>
+</div>
+<div class="product-details" *ngIf="product">
+
+  <button class="back-btn" routerLink="/products">← Back to Products</button>
+

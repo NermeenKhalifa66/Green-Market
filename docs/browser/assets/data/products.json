@@ -1,0 +1,220 @@
+[
+
+  {
+    "id": 1,
+    "name": "Tomato",
+    "price": 1.5,
+    "image": "assets/images/tomato.jpg",
+    "category": "Vegetables"
+  },
+  {
+    "id": 2,
+    "name": "Cucumber",
+    "price": 1.2,
+    "image": "assets/images/cucumber.jpg",
+    "category": "Vegetables"
+  },
+  {
+    "id": 3,
+    "name": "Carrot",
+    "price": 0.8,
+    "image": "assets/images/carrot.jpg",
+    "category": "Vegetables"
+  },
+  {
+    "id": 4,
+    "name": "Potato",
+    "price": 1.0,
+    "image": "assets/images/potato.jpg",
+    "category": "Vegetables"
+  },
+  {
+    "id": 5,
+    "name": "Onion",
+    "price": 0.9,
+    "image": "assets/images/onion.jpg",
+    "category": "Vegetables"
+  },
+  {
+    "id": 6,
+    "name": "Pepper",
+    "price": 1.4,
+    "image": "assets/images/pepper.jpg",
+    "category": "Vegetables"
+  },
+
+
+  {
+    "id": 7,
+    "name": "Apple",
+    "price": 2.5,
+    "image": "assets/images/apple.jpg",
+    "category": "Fruits"
+  },
+  {
+    "id": 8,
+    "name": "Banana",
+    "price": 2.0,
+    "image": "assets/images/banana.jpg",
+    "category": "Fruits"
+  },
+  {
+    "id": 9,
+    "name": "Orange",
+    "price": 2.3,
+    "image": "assets/images/orange.jpg",
+    "category": "Fruits"
+  },
+  {
+    "id": 10,
+    "name": "Grapes",
+    "price": 3.0,
+    "image": "assets/images/grapes.jpg",
+    "category": "Fruits"
+  },
+  {
+    "id": 11,
+    "name": "Strawberry",
+    "price": 3.5,
+    "image": "assets/images/strawberry.jpg",
+    "category": "Fruits"
+  },
+  {
+    "id": 12,
+    "name": "Mango",
+    "price": 4.0,
+    "image": "assets/images/mango.jpg",
+    "category": "Fruits"
+  },
+
+  {
+    "id": 13,
+    "name": "Milk",
+    "price": 1.8,
+    "image": "assets/images/milk.jpg",
+    "category": "Dairy"
+  },
+  {
+    "id": 14,
+    "name": "Cheese",
+    "price": 4.0,
+    "image": "assets/images/cheese.jpg",
+    "category": "Dairy"
+  },
+  {
+    "id": 15,
+    "name": "Yogurt",
+    "price": 1.5,
+    "image": "assets/images/yogurt.jpg",
+    "category": "Dairy"
+  },
+  {
+    "id": 16,
+    "name": "Butter",
+    "price": 3.2,
+    "image": "assets/images/butter.jpg",
+    "category": "Dairy"
+  },
+  {
+    "id": 17,
+    "name": "Ice Cream",
+    "price": 2.8,
+    "image": "assets/images/cream.jpg",
+    "category": "Dairy"
+  },
+  {
+    "id": 18,
+    "name": "Labneh",
+    "price": 2.3,
+    "image": "assets/images/labneh.jpg",
+    "category": "Dairy"
+  },
+
+ 
+  {
+    "id": 19,
+    "name": "Chips",
+    "price": 2.0,
+    "image": "assets/images/chips.jpg",
+    "category": "Snacks"
+  },
+  {
+    "id": 20,
+    "name": "Popcorn",
+    "price": 1.5,
+    "image": "assets/images/popcorn.jpg",
+    "category": "Snacks"
+  },
+  {
+    "id": 21,
+    "name": "Chocolate",
+    "price": 2.2,
+    "image": "assets/images/chocolate.jpg",
+    "category": "Snacks"
+  },
+  {
+    "id": 22,
+    "name": "Cookies",
+    "price": 2.8,
+    "image": "assets/images/cookies.jpg",
+    "category": "Snacks"
+  },
+  {
+    "id": 23,
+    "name": "Nuts",
+    "price": 3.5,
+    "image": "assets/images/nuts.jpg",
+    "category": "Snacks"
+  },
+  {
+    "id": 24,
+    "name": "Crackers",
+    "price": 2.6,
+    "image": "assets/images/crackers.jpg",
+    "category": "Snacks"
+  },
+
+ 
+  {
+    "id": 25,
+    "name": "Water",
+    "price": 1.0,
+    "image": "assets/images/water.jpg",
+    "category": "Beverages"
+  },
+  {
+    "id": 26,
+    "name": "Juice",
+    "price": 2.0,
+    "image": "assets/images/juice.jpg",
+    "category": "Beverages"
+  },
+  {
+    "id": 27,
+    "name": "Soda",
+    "price": 1.5,
+    "image": "assets/images/soda.jpg",
+    "category": "Beverages"
+  },
+  {
+    "id": 28,
+    "name": "Tea",
+    "price": 1.8,
+    "image": "assets/images/tea.jpg",
+    "category": "Beverages"
+  },
+  {
+    "id": 29,
+    "name": "Coffee",
+    "price": 2.2,
+    "image": "assets/images/coffee.jpg",
+    "category": "Beverages"
+  },
+  {
+    "id": 30,
+    "name": "Energy Drink",
+    "price": 3.0,
+    "image": "assets/images/energy.jpg",
+    "category": "Beverages"
+  }
+]

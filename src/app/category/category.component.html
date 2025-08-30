@@ -1,0 +1,16 @@
+<div class="slider-container">
+  <button class="btn-prev" (click)="prev()">&#10094;</button>
+
+  <div class="slider-wrapper">
+    <div class="category-card" *ngFor="let cat of displayedCategories">
+      <a [routerLink]="['/products-by-category', cat.category]">
+        <div class="circle-image">
+          <img [src]="cat.image" alt="{{ cat.category }}" />
+          <div class="category-name">{{ cat.category | titlecase }}</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <button class="btn-next" (click)="next()">&#10095;</button>
+</div>
